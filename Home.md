@@ -47,3 +47,4 @@ LSGAN model according to **least square generative adversarial net**
 
 ## BEGAN
 BEGAN model according to **BEGAN:Boundary Equilibrium Generative Adversarial Networks**
+model collapse(20180822)
