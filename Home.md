@@ -51,3 +51,10 @@ LSGAN model according to **least square generative adversarial net**
 ## BEGAN
 BEGAN model according to **BEGAN:Boundary Equilibrium Generative Adversarial Networks**
 model collapse(20180822)
+
+## InfoGAN
+InfoGAN model according to **Infogan: Interpretable representation learning by information maximizing generative adversarial nets**
+### loss curve for InfoGAN
+![loss curve](https://note.youdao.com/yws/public/resource/7baabd56fbc268806e54db0929370c5f/xmlnote/3588443C75874718BCA6F45129A2CB9C/23279)
+### reslult
+![result](https://note.youdao.com/yws/public/resource/7baabd56fbc268806e54db0929370c5f/xmlnote/831D099796E04FCE85F92C493A588EE2/23282)
