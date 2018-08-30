@@ -22,6 +22,10 @@ Note: maybe something wrong about the loss curve
 
 ## improved dcgan
 improved DCGAN model accdording to **improved Techniques for Training GANs**
+### loss curve for Improved DCGAN
+![loss curve](https://note.youdao.com/yws/public/resource/7baabd56fbc268806e54db0929370c5f/xmlnote/086370DEE81B4C54BD53FCCD62B16818/23062)
+### result
+![result](https://note.youdao.com/yws/public/resource/7baabd56fbc268806e54db0929370c5f/xmlnote/CF106F3595CD41D6811C76789BE65966/23065)
 
 ## WGAN
 WGAN model according **Wasserstein GAN**
