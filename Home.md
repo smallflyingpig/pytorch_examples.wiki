@@ -2,7 +2,10 @@
 
 ## gan_plain
 GAN model according to Generative Adversarial Nets
-
+### loss curve for GAN
+![loss curve](https://note.youdao.com/yws/public/resource/7baabd56fbc268806e54db0929370c5f/xmlnote/8037CBC9738841D9A69D41FCAFDB9DC8/23274)
+### result of GAN
+![result](https://note.youdao.com/yws/public/resource/7baabd56fbc268806e54db0929370c5f/xmlnote/D661D244AF3E4715A92956C17583C3ED/23277)
 ## mnist classification
 classification model according the example of pytorch
 
